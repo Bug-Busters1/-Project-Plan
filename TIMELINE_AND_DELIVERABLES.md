@@ -4,34 +4,33 @@
 
 ---
 
-## 📅 1. الجدول الزمني التفصيلي (Detailed Timeline)
-يمثل هذا الجدول خارطة الطريق الزمنية والمواعيد النهائية لتسليم كل مرحلة:
+## 📅 1. المراحل الزمنية (Phases)
+يبدأ المشروع في 8 أكتوبر 2026 وينتهي بالتسليم النهائي في 17 ديسمبر 2026:
 
-| المرحلة (Phase) | المهام الأساسية (Key Tasks) | المدة المتوقعة | تاريخ البداية | الموعد النهائي (Deadline) |
+| المرحلة (Phase) | المهام الأساسية (Key Tasks) | المدة | تاريخ البداية | تاريخ النهاية |
 | :--- | :--- | :---: | :---: | :---: |
-| **Phase 1: Planning** | كتابة الـ Proposal، الخطة، الـ KPIs، والمخاطر | أسبوع واحد | 15 Oct 2026 | 22 Oct 2026 |
-| **Phase 2: System Design** | تصميم UI/UX، تجهيز Database Schema | أسبوعين | 23 Oct 2026 | 05 Nov 2026 |
-| **Phase 3: Development** | برمجة Backend، Frontend، وربط نموذج الـ AI | 3 أسابيع | 06 Nov 2026 | 26 Nov 2026 |
-| **Phase 4: QA & Testing** | تنفيذ Test Cases، والتحقق من دقة الـ AI | أسبوعين | 27 Nov 2026 | 10 Dec 2026 |
-| **Phase 5: Deployment** | استضافة المشروع والبريزنتيشن النهائية | أسبوع واحد | 11 Dec 2026 | 17 Dec 2026 |
+| **Phase 1: Planning** | كتابة الـ Proposal، خطة المشروع، توزيع المهام، المخاطر، والـ KPIs | أسبوع | 08 Oct 2026 | 15 Oct 2026 |
+| **Phase 2: Analysis & Design** | تحليل النظام، تصميم UI/UX و Database Schema، خطة الاختبار وحالات الاختبار | أسبوعان | 16 Oct 2026 | 29 Oct 2026 |
+| **Phase 3: Development** | برمجة الـ Backend والـ Frontend وربط نموذج الـ AI | أسبوعان | 30 Oct 2026 | 12 Nov 2026 |
+| **Phase 4: Testing & QA** | تنفيذ الاختبارات اليدوية، الأتمتة، إصلاح العيوب وإعادة الاختبار، و UAT | 3 أسابيع | 13 Nov 2026 | 04 Dec 2026 |
+| **Phase 5: Delivery** | الاستضافة، مراجعة التوثيق النهائي، والعرض التقديمي | أسبوعان | 05 Dec 2026 | 17 Dec 2026 |
 
 ---
 
 ## 📦 2. نقاط التسليم والمخرجات (Milestones & Deliverables)
-سيتم تقييم تقدم المشروع بناءً على نقاط التسليم التالية:
+تُقيَّم نقاط التسليم التالية، وكل نقطة تُغلق Sprint:
 
-### 🎯 Milestone 1: التوثيق والتخطيط (نحن هنا)
-* **المخرجات:** Project Proposal, Project Plan, Task Assignment, Risk Assessment, KPIs.
-* **تاريخ التسليم:** 22 Oct 2026.
+| نقطة التسليم (Milestone) | التاريخ | المخرجات |
+| :--- | :---: | :--- |
+| **M1 - Documentation & planning** | Thu 15 Oct 2026 | Project Proposal، Project Plan، WBS، Task Assignment، Risk Assessment، KPIs |
+| **M2 - Design & system architecture** | Thu 22 Oct 2026 | Use case و component diagrams، Software Architecture، ERD |
+| **M3 - Testing & validation plan** | Thu 29 Oct 2026 | Test Plan، حالات الاختبار مرتبطة بالمتطلبات، UAT Plan |
+| **M4 - Build (alpha)** | Thu 12 Nov 2026 | Backend APIs، AI triage engine، Frontend |
+| **M5 - Manual test execution** | Thu 19 Nov 2026 | تنفيذ الاختبارات اليدوية، Defect Log |
+| **M6 - Automation** | Thu 26 Nov 2026 | Automated pytest suite، Coverage |
+| **Final discussion** | Fri 04 Dec 2026 | Regression و UAT والعرض أمام اللجنة |
+| **Final delivery** | Thu 17 Dec 2026 | النظام المستضاف والتوثيق النهائي |
 
-### 🎯 Milestone 2: التصميم وبنية النظام
-* **المخرجات:** UI/UX Mockups, ERD & Database Schema, Architecture Diagram.
-* **تاريخ التسليم:** 05 Nov 2026.
+---
 
-### 🎯 Milestone 3: النظام الأولي (Alpha Release)
-* **المخرجات:** تطبيق ويب فعال بشكل أساسي، الـ APIs تعمل، ونموذج الـ AI مدمج بشكل مبدئي.
-* **تاريخ التسليم:** 26 Nov 2026.
-
-### 🎯 Milestone 4: التسليم النهائي (Final Release)
-* **المخرجات:** النظام الكامل المستضاف، تقارير الاختبار، العرض التقديمي النهائي.
-* **تاريخ التسليم:** 17 Dec 2026.
+`Project Planner` **Ahmed Omar** | `Team` **Bug Busters1**
