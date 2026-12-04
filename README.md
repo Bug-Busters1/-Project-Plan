@@ -22,3 +22,9 @@
    * يحتوي على المواعيد النهائية (Deadlines).
    * تسلسل المهام (Timeline).
    * المخرجات المطلوبة لكل مرحلة (Milestones & Deliverables).
+
+## 🔗 مستودعات المشروع (Related repositories)
+
+- [qa-ai-bug-triage](https://github.com/Bug-Busters1/qa-ai-bug-triage) — الكود الفعلي للـ MVP ودليل التشغيل (README_MVP.md).
+- [QA-KPIs](https://github.com/Bug-Busters1/QA-KPIs) — خطة الاختبار وسجل حالات الاختبار وتقارير M3 وM5 وM6.
+- [System-Analysis-Design](https://github.com/Bug-Busters1/System-Analysis-Design) — تحليل وتصميم النظام وتوثيق الـ API.

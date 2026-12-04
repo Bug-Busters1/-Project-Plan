@@ -2,6 +2,8 @@
 
 `Project Planner` **Ahmed Omar** | `Team` **Bug Busters1**
 
+> **ملاحظة (4 ديسمبر 2026):** قائمة الأدوات أدناه هي خطة M1 الأصلية. التقنيات التي بُني بها الـ MVP فعلا موصوفة في [README_MVP.md](https://github.com/Bug-Busters1/qa-ai-bug-triage/blob/main/README_MVP.md): React + Vite، وFastAPI، وSQLite، وscikit-learn. لم يُستخدم Jira ولا PostgreSQL ولا NLTK في النسخة المبنية.
+
 ---
 
 ## 📌 1. هيكل تقسيم العمل (Work Breakdown Structure - WBS)
