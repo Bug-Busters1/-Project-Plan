@@ -23,6 +23,9 @@
    * تسلسل المهام (Timeline).
    * المخرجات المطلوبة لكل مرحلة (Milestones & Deliverables).
 
+3. 📊 [خريطة جانت والـ Sprint Backlog (BugBusters1_M1_Gantt_and_Sprint_Backlog.docx)](./BugBusters1_M1_Gantt_and_Sprint_Backlog.docx)
+   * الجدول الزمني التفصيلي للـ Sprints ومهام كل مرحلة.
+
 ## 🔗 مستودعات المشروع (Related repositories)
 
 - [qa-ai-bug-triage](https://github.com/Bug-Busters1/qa-ai-bug-triage) — الكود الفعلي للـ MVP ودليل التشغيل (README_MVP.md).
